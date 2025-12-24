@@ -1,0 +1,5 @@
+{
+  "name": "ExoHunter AI",
+  "description": "An advanced AI-powered exoplanet classification interface using NASA dataset parameters and Gemini 3 reasoning.",
+  "requestFramePermissions": []
+}
